@@ -1,12 +1,12 @@
 {
-  "version": "3.6.0",
-  "published_at": "2026-12-17T22:21:59Z",
-  "notes": "Compatibilidad universal Android (Samsung, Honor/Huawei, Xiaomi, OPPO/Realme, Motorola, Pixel), Estado del monitoreo en Ajustes, 7 canales de notificacion con acciones rapidas y privacidad en bloqueo, y prueba OTA end-to-end verificada.",
-  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v3.6.0/RECODEX-BUZON-Windows-x64.exe",
-  "windows_sha256": "19e0be906e0a41f617875ea2d66133264d5711b671cf4e814a4a3bf9306daf5f",
-  "windows_size": 6488064,
-  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v3.6.0/RECODEX-BUZON-Android-arm64.apk",
-  "android_sha256": "5b97bc539b26bbe030bba1b555fb334c7835e35b73b9c44f338a55ed889159c5",
-  "android_size": 1255338,
-  "signature_ed25519": "34ccbd0324234bc4d6a6503cc3d6c18d03749e7597882027b1ea2cfdebcf2c0381de6e899319c9adcc3c7ff34901fa1b23e722319fe2a687a20fdb75d36ab209"
+  "version": "3.7.0",
+  "published_at": "2026-12-17T23:09:02Z",
+  "notes": "V3.7.0: 17 familias documentales SUNAT, prioridades conservadoras, visor PDF optimizado con reciclaje de memoria, verificacion Ed25519 compatible con Android 8-16 y actualizaciones OTA verificadas.",
+  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v3.7.0/RECODEX-BUZON-Windows-x64.exe",
+  "windows_sha256": "a10eb656a2bcb3e74750dea2d88488dfbba0c5592a57a7a1adbea697b5f31d00",
+  "windows_size": 6495232,
+  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v3.7.0/RECODEX-BUZON-Android-arm64.apk",
+  "android_sha256": "1f59a714d67e85c2e1fb02cd997ca0f35e672bf0d4dd8b790788d5548201b4d9",
+  "android_size": 1320311,
+  "signature_ed25519": "f43fae3f8a1ecf384bd156a54bb4de022483f8d1cb81ed10751fba53960a6ed7ba50556fd8393d873056202537b891908657854b2bddc6e33adb800dd3390d0e"
 }

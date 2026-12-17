@@ -1,5 +1,15 @@
 # Changelog — RECODEX-BUZÓN
 
+## [3.7.0] - 2026-12-17
+### Agregado
+- **Clasificación documental SUNAT en 17 familias (`classifier.rs`, `DocumentClassifier.kt`):** clasificación conservadora compartida entre Windows y Android (`Cobranza coactiva`, `Embargos y medidas cautelares`, `Órdenes de pago`, `Resoluciones de multa`, `Fiscalización / verificación`, `Requerimientos`, `Esquelas y citaciones`, `Cartas inductivas e inconsistencias`, `Fraccionamiento / aplazamiento`, `Devoluciones / compensaciones`, `Declaraciones y pagos`, `Comprobantes de pago electrónicos`, `Libros y registros electrónicos`, `Expediente / trámite`, `Inscripción y ficha RUC`, `Beneficios y exoneraciones`, `Comunicación general`), con elevación de prioridad al inspeccionar adjuntos, extracción estricta de números de expediente (`EXPEDIENTE`) y revisión manual explícita ante documentos sin clasificar.
+- **Visor PDF endurecido y con gestión de memoria (`PdfViewerDialog.kt`):** renderizado en `Dispatchers.IO`, límites adaptativos de píxeles (`750_000` en baja RAM / `1_500_000` estándar), reciclaje explícito de `Bitmap` al cerrar (`DisposableEffect`), manejo seguro de `OutOfMemoryError` y PDFs protegidos/corruptos con reintento, zoom `1x–3x`, navegación entre páginas y apertura externa.
+- **Verificación Ed25519 universal en Android (`AppUpdater.kt`):** verificación criptográfica mediante BouncyCastle (`Ed25519Signer`) compatible con Android 8 a 16 (API 26–35), validación de `packageName` antes de invocar el instalador del sistema y caché verificada de manifiesto (`updater.rs`).
+
+### Corregido
+- **Workflow CI (`.github/workflows/ci.yml`):** omisión de la prueba online SUNAT en runners sin credenciales (`-- --skip test_sunat_diagnostico_y_detalle_real`) y ejecución unificada de `gradle testReleaseUnitTest assembleRelease --no-daemon`.
+- **Prueba OTA local (`updater.rs`):** versión de prueba desacoplada de la versión instalada (`99.0.0`) para evitar fallos en futuras publicaciones.
+
 ## [3.6.0] - 2026-12-17
 ### Agregado
 - **Compatibilidad universal Android (`DeviceCompatibility.kt`):** detección por APIs oficiales de fabricante, modelo, versión Android, ABI, estado de permisos de notificación, canales silenciados, restricciones de batería/segundo plano y conectividad; recomendaciones específicas para Samsung One UI, Honor/Huawei (MagicOS/EMUI, incluido Honor 50), Xiaomi/Redmi/POCO (MIUI/HyperOS), OPPO/Realme/OnePlus, Motorola, Pixel y Android estándar mostradas únicamente cuando existe riesgo de restricción.
