@@ -1,12 +1,12 @@
 {
-  "version": "3.5.0",
-  "published_at": "2026-12-17T22:02:55Z",
-  "notes": "Sincronizacion completa/incremental corregida en Android, decodificacion HTML y porcentual completa, visor documental independiente y actualizador con ETag y notificaciones dedicadas.",
-  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v3.5.0/RECODEX-BUZON-Windows-x64.exe",
-  "windows_sha256": "d1b103aacb995d55c955b389b3870013338f5583a6274ca573ee1d77b9ca8879",
+  "version": "3.6.0",
+  "published_at": "2026-12-17T22:21:59Z",
+  "notes": "Compatibilidad universal Android (Samsung, Honor/Huawei, Xiaomi, OPPO/Realme, Motorola, Pixel), Estado del monitoreo en Ajustes, 7 canales de notificacion con acciones rapidas y privacidad en bloqueo, y prueba OTA end-to-end verificada.",
+  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v3.6.0/RECODEX-BUZON-Windows-x64.exe",
+  "windows_sha256": "19e0be906e0a41f617875ea2d66133264d5711b671cf4e814a4a3bf9306daf5f",
   "windows_size": 6488064,
-  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v3.5.0/RECODEX-BUZON-Android-arm64.apk",
-  "android_sha256": "1721349d4558e57514a92769ad9becafabfd7b9bcf8493a9741ea28718320711",
-  "android_size": 1255298,
-  "signature_ed25519": "3a73290d9312aa35e3af669563b11badbfc935e131cb54d00baeb4f2abae8afaa33a300ad698990e148c1c328642d877325a7cc931b9fa9a1a64e6ac9429b308"
+  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v3.6.0/RECODEX-BUZON-Android-arm64.apk",
+  "android_sha256": "5b97bc539b26bbe030bba1b555fb334c7835e35b73b9c44f338a55ed889159c5",
+  "android_size": 1255338,
+  "signature_ed25519": "34ccbd0324234bc4d6a6503cc3d6c18d03749e7597882027b1ea2cfdebcf2c0381de6e899319c9adcc3c7ff34901fa1b23e722319fe2a687a20fdb75d36ab209"
 }

@@ -1,5 +1,12 @@
 # Changelog — RECODEX-BUZÓN
 
+## [3.6.0] - 2026-12-17
+### Agregado
+- **Compatibilidad universal Android (`DeviceCompatibility.kt`):** detección por APIs oficiales de fabricante, modelo, versión Android, ABI, estado de permisos de notificación, canales silenciados, restricciones de batería/segundo plano y conectividad; recomendaciones específicas para Samsung One UI, Honor/Huawei (MagicOS/EMUI, incluido Honor 50), Xiaomi/Redmi/POCO (MIUI/HyperOS), OPPO/Realme/OnePlus, Motorola, Pixel y Android estándar mostradas únicamente cuando existe riesgo de restricción.
+- **Centro «Estado del monitoreo» en Ajustes (Android):** muestra monitoreo activo, notificaciones permitidas, canales deshabilitados, última sincronización, próxima consulta estimada, perfil energético (`Ahorro 45m`, `Equilibrado 15m`, `Personalizado 15–180m`), conectividad, restricciones y botones «Probar aviso» y «Comprobar red».
+- **Notificaciones universales y privacidad (`SyncWorker.kt`, `NotificationActionReceiver.kt`):** 7 canales independientes (`recodex_info`, `recodex_importante`, `recodex_urgente`, `recodex_critico`, `recodex_recordatorios`, `recodex_conexion`, `recodex_updates`), agrupación por empresa, acciones rápidas (`Confirmar`, `Posponer 1h`, abrir buzón) y opción para ocultar información tributaria en pantalla de bloqueo (`VISIBILITY_PRIVATE`).
+- **Verificación OTA end-to-end (`updater.rs`):** prueba reproducible contra servidor HTTP local (`200 OK` + firma Ed25519 + `ETag` + `304 Not Modified` + payload PE `MZ`).
+
 ## [3.5.0] - 2026-12-17
 ### Corregido
 - **Sincronización completa e incremental en Android (`BuzonDb.kt`, `SunatClient.kt`, `MainActivity.kt`):** corregido el bug que marcaba `linea_base_completada=1` tras guardar la primera página (`25` ítems) y corregida la condición `endPage > 0 && page >= endPage` para completar todas las páginas históricas antes de establecer la línea base.
