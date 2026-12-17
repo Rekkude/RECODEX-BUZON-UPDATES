@@ -1,12 +1,12 @@
 {
-  "version": "3.4.0",
-  "published_at": "2026-12-17T21:48:19Z",
-  "notes": "Conexion Android corregida (SunatCookieJar + WAF), iconografia vectorial, identidad grafica oficial Windows/Android y consistencia de perfiles energeticos.",
-  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v3.4.0/RECODEX-BUZON-Windows-x64.exe",
-  "windows_sha256": "a6e0908083b0a056d226b5cf73721c6a8e332ea98e31cab7d92b6519f12b5dda",
-  "windows_size": 6482944,
-  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v3.4.0/RECODEX-BUZON-Android-arm64.apk",
-  "android_sha256": "b012445809460a67e685fc258a2b7f29096d0e7cb7cb25ec677053ed5a261002",
-  "android_size": 1238914,
-  "signature_ed25519": "eef68d98b8f0a525199a3afc3fa9276fcd066c7a7a214ddca60bb4a8b49c5628a636f27cee8cdd583821d26bbccaabafbcb36eb412eb57d6faf713e140923e00"
+  "version": "3.5.0",
+  "published_at": "2026-12-17T22:02:55Z",
+  "notes": "Sincronizacion completa/incremental corregida en Android, decodificacion HTML y porcentual completa, visor documental independiente y actualizador con ETag y notificaciones dedicadas.",
+  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v3.5.0/RECODEX-BUZON-Windows-x64.exe",
+  "windows_sha256": "d1b103aacb995d55c955b389b3870013338f5583a6274ca573ee1d77b9ca8879",
+  "windows_size": 6488064,
+  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v3.5.0/RECODEX-BUZON-Android-arm64.apk",
+  "android_sha256": "1721349d4558e57514a92769ad9becafabfd7b9bcf8493a9741ea28718320711",
+  "android_size": 1255298,
+  "signature_ed25519": "3a73290d9312aa35e3af669563b11badbfc935e131cb54d00baeb4f2abae8afaa33a300ad698990e148c1c328642d877325a7cc931b9fa9a1a64e6ac9429b308"
 }

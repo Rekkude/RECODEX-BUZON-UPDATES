@@ -1,5 +1,15 @@
 # Changelog — RECODEX-BUZÓN
 
+## [3.5.0] - 2026-12-17
+### Corregido
+- **Sincronización completa e incremental en Android (`BuzonDb.kt`, `SunatClient.kt`, `MainActivity.kt`):** corregido el bug que marcaba `linea_base_completada=1` tras guardar la primera página (`25` ítems) y corregida la condición `endPage > 0 && page >= endPage` para completar todas las páginas históricas antes de establecer la línea base.
+- **Decodificación completa de descripciones:** soporte de entidades HTML doblemente escapadas (`aqu&amp;iacute;` → `aquí`) y codificación porcentual (`Cr%26%23233;dito` → `Crédito`), eliminación de separadores `|` en párrafos normales y omisión de ruido técnico (`Sistema: 0`) tanto en Rust (`doc_parser.rs`) como en Android (`SunatClient.kt`).
+- **Actualizador verificable (`updater.rs`, `AppUpdater.kt`):** nunca informa «Ya tienes la versión más reciente» ante errores de red, HTTP 404 o firmas inválidas; agrega soporte **ETag / If-None-Match (`304 Not Modified`)** y distingue `Available`, `UpToDate`, `Cached` y `Error`.
+
+### Agregado
+- **Visor documental independiente de pantalla completa en Android:** reemplaza el diálogo modal por una pantalla completa adaptable con tablas reales (`TablaEstructurada`), alternancia Estructurado/Original, adjuntos/PDF y recordatorios rápidos conservando búsqueda y posición de lista al volver.
+- **Notificaciones dedicadas de actualización:** canal independiente `recodex_updates` en Android (abriendo `Ajustes` al pulsar) y aviso único por versión en Windows con tono discreto.
+
 ## [3.4.0] - 2026-12-17
 ### Corregido
 - **Conexión Android (`SunatClient.kt`):** reemplazo de `CookieManager`/`HttpCookie.parse` por `SunatCookieJar` RFC-compatible (soporta `Domain=.sunat.gob.pe`, `SameSite=None`, `HttpOnly` y rutas), `Accept-Encoding: identity` para F5 BIG-IP ASM WAF, extracción completa de campos ocultos `<input>` en `loginMenuSol` y `Accept: application/json` en `listNotiMenPag`.
