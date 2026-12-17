@@ -1,5 +1,17 @@
 # Changelog — RECODEX-BUZÓN
 
+## [3.4.0] - 2026-12-17
+### Corregido
+- **Conexión Android (`SunatClient.kt`):** reemplazo de `CookieManager`/`HttpCookie.parse` por `SunatCookieJar` RFC-compatible (soporta `Domain=.sunat.gob.pe`, `SameSite=None`, `HttpOnly` y rutas), `Accept-Encoding: identity` para F5 BIG-IP ASM WAF, extracción completa de campos ocultos `<input>` en `loginMenuSol` y `Accept: application/json` en `listNotiMenPag`.
+- **Estados reales de sincronización (`MainActivity.kt`):** cierre garantizado `try/finally { syncing = false }` para evitar bloqueos infinitos en «Sincronizando con SUNAT», progreso por etapas y guardado progresivo de la primera página.
+- **Consistencia energética Android:** descripción dinámica en `Ajustes` acorde al perfil seleccionado (`Ahorro 45 min` / `Equilibrado 15 min`), ocultamiento de detalles técnicos en `Avanzado` y botón de prueba de notificaciones.
+
+### Agregado
+- **Identidad gráfica oficial RECODEX-BUZÓN:**
+  - Windows: icono multi-resolución (`16, 24, 32, 48, 64, 128, 256` px) incrustado en recursos PE del EXE (`winresource`) y bandeja del sistema.
+  - Android: icono adaptativo vectorial (`ic_launcher`, `ic_launcher_round`, monocromático), icono monocromático de notificación (`ic_stat_buzon`) e iconos vectoriales propios en barra de navegación (eliminando letras `B/S/E/A` y morados genéricos).
+- Pruebas contractuales Android (`SunatCookieAndUpdaterTest.kt`) para `SunatCookieJar` y comparación de versiones.
+
 ## [3.3.0] - 2026-12-17
 ### Agregado
 - **Actualizador automático verificado (Windows y Android):**
