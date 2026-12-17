@@ -1,0 +1,62 @@
+# Changelog — RECODEX-BUZÓN
+
+## [3.3.0] - 2026-12-17
+### Agregado
+- **Actualizador automático verificado (Windows y Android):**
+  - Canal público independiente en `https://github.com/Rekkude/RECODEX-BUZON-UPDATES` con manifiesto firmado mediante **Ed25519** y verificación **SHA-256** (sin tokens privados en las aplicaciones).
+  - Comprobación automática al iniciar (con caché de 24 h), verificación periódica cada 24 h integrada en el planificador existente, consulta manual en `Configuración → Actualizaciones` y punto indicador discreto junto al icono de configuración.
+  - Descarga por streaming con progreso real, cancelación, respaldo preventivo de SQLite antes de actualizar, opción «Actualizar ahora», «Actualizar al cerrar» (Windows), «Recordarme después» y opción «Solo WiFi» (Android con `FileProvider` y `versionCode = 330`).
+- **Interfaz responsive perfeccionada:**
+  - Separador central ajustable mediante arrastre en vista dividida de Windows, ajuste automático de textos (`wrap()`), tablas con desplazamiento horizontal contenido y conservación de filtros/página/scroll al redimensionar.
+  - Validación visual en Windows (`1040×679` y `740×540`) y soporte `imePadding()` / `FileProvider` en Android.
+
+## [3.2.0] - 2026-12-17
+### Corregido
+- Motor de interpretación documental estructurado (`core/src/doc_parser.rs`) con parser HTML5 (`scraper`): elimina `<style>`, `<script>`, CSS y etiquetas técnicas, conservando tablas, listas, encabezados y enlaces.
+- Corrección de falsos positivos en extracción de identificadores (p. ej. `Doc: 336699;font-family`) mediante `es_identificador_documental_valido`.
+- Adaptador estructurado para mensajes JSON de SUNAT como «Vencimiento del Registro de Compras y Ventas» (`tbodyCompras`, `tbodyVentas`, `periodo`, `sistema`, `razonSocial`), presentados en tablas limpias en lugar de JSON crudo.
+- Motor de descargas seguro en Windows y Android (`descargar_adjunto` / `descargarArchivo`): seguimiento de redirecciones HTTP `301`/`302`/`303`/`307`/`308` (hasta 6 saltos), resolución de enlaces relativos, detección de redirección a login con renovación automática de sesión, prevención de bucles, descarga por streaming a `.part` y validación de `Content-Type`/bytes mágicos sin inventar extensiones `.pdf` sobre enlaces de consulta.
+
+### Agregado
+- Nuevo visor documental integrado de 8 secciones con vista dividida en pantallas amplias (≥ 920 px), modo maximizado, búsqueda interna con resaltado, vista «Original legible» para auditoría, estados de descarga y descarga por lotes.
+- Sistema persistente de **Seguimiento y Recordatorios** (`recordatorios` en SQLite): accesos rápidos (`15 min`, `1 h`, `3 h`, `Mañana`, `Próx. semana`), fecha/hora personalizada, repetición (`Una vez`, `Diaria`, `Semanal`), notas internas, recuperación tras reinicio sin duplicados y pestaña dedicada (`Hoy`, `Próximos`, `Vencidos`, `Completados`, `Cancelados`).
+- Configuración individual por empresa (`empresa_config` en SQLite): monitoreo activo/pausado, intervalo personalizado, alcance Notificaciones/Mensajes, prioridad mínima, sonidos y alerta por desconexión.
+- Configuración general categorizada (`General`, `Sincronización`, `Notificaciones`, `Sonido`, `Seguimiento`, `Almacenamiento`, `Avanzado`) con limpieza de caché y restablecimiento de valores predeterminados.
+- Paridad **Android V3.2** (`versionCode = 320`, `versionName = "3.2.0"`): pestaña `Seguimiento`, recordatorios persistentes en `WorkManager` + `BuzonDb` v3, configuración por empresa, parser estructurado de Compras/Ventas y descargas con redirecciones HTTP 301/302.
+
+## [3.1.0] - 2026-12-17
+### Corregido
+- Ordenamiento cronológico real mediante `fecha_orden` (`YYYY-MM-DD HH:MM:SS`) en Windows y Android, evitando que documentos históricos (2018) aparezcan antes de los recientes.
+- Recuperación completa de documentos en `obtenerDetalleNotiMen`: además de `listAttach`, ahora extrae y resuelve enlaces HTML internos `<a href="...">` dentro de `msjMensaje` (p. ej. Constancia de Imputación) y plantillas `indTexto == 3`, con deduplicación SHA-256.
+- Eliminación del límite fijo de 25 páginas en la primera sincronización completa (paginación reanudable hasta 500 páginas por tipo) y sincronización incremental posterior.
+- Limpieza de falsas alertas históricas heredadas de V2/V3 sin eliminar documentos ni confirmaciones locales legítimas, y eliminación de ventanas modales bloqueantes invasivas.
+- Corrección de mojibake UTF-8 (`NotificaciÃ³n` → `Notificación`) en búsquedas y visualización.
+
+### Agregado
+- Buscador instantáneo **SQLite FTS5** (`notificaciones_fts`) con normalización inteligente (sin tildes, mayúsculas ni guiones: `0230022817128` encuentra `023-002-2817128`).
+- Virtualización paginada de resultados (50 registros/página) con filtros persistentes por año dinámico, mes, rango de fechas, accesos rápidos (`Hoy`, `7 días`, `30 días`, `90 días`, `Este mes`, `Este año`), empresa, estado SUNAT/local y adjuntos.
+- Inteligencia documental determinista (`extraer_inteligencia_documental`): extracción de expediente, resolución, orden de pago, importe, periodo tributario y documentos relacionados por expediente.
+- Control granular de sonido: volumen maestro inicial 25%, volumen independiente por prioridad, vista previa de tonos cálidos y silenciamiento por empresa.
+- Registro AUMID `RECODEX.Buzon.V3` en Windows para notificaciones Toast nativas y descarga por lotes de todos los adjuntos de una notificación.
+- Paridad **Android V3.1** (`versionCode = 310`): orden cronológico, filtro de año dinámico, búsqueda normalizada sin guiones, extracción de enlaces HTML internos, sincronización incremental y perfiles energéticos (`Ahorro 45m` / `Equilibrado 15m`).
+
+## [3.0.0] - 2026-12-17
+### Corregido
+- Parámetros reales de `obtenerDetalleNotiMen` (`codigoMensaje`, `tipoMsj` y cabecera `X-Ruc`) y descarga oficial de adjuntos mediante `bajarArchivo/{codArchivo}/{anexo}/{sistema}/{ruc}`.
+- Validación de contenido en descargas (detección de HTML/JSON de error disfrazado de PDF y saneamiento estricto de nombres de archivo).
+- Línea base en la primera sincronización para evitar tormentas de notificaciones con documentos históricos.
+
+### Agregado
+- Estructura monorepositorio (`core/`, `windows/`, `android/`, `docs/`, `.github/workflows/`).
+- Visor integrado de documentos y PDF en Windows con advertencia previa cuando abrir el documento puede marcarlo como leído en SUNAT.
+- Máquina de estados persistente de 9 estados por empresa y cola de salida transaccional en SQLite (`cola_notificaciones`).
+- Alerta tras >15 min sin conexión (una vez por incidente) y confirmación discreta al restablecerse.
+- Sonidos suaves, breves y no estridentes con horario silencioso y bloqueo de reproducción simultánea.
+- Aplicación nativa **Android** (Kotlin + Jetpack Compose + WorkManager + Android Keystore + PdfRenderer + puente JNI a `recodex_buzon_core`).
+
+## [2.0.0] - 2026-12-17
+- Corrección de pre-login SUNAT (`MenuInternet.htm` -> `redirect(...)` OAuth2 y `http1_title_case_headers`).
+- Rediseño minimalista inspirado en RECODEX-AI Native Studio (`820 × 620`, 2 secciones, 0% CPU en reposo).
+
+## [1.0.0] - 2026-12-17
+- Versión inicial portable en Rust x64 con DPAPI, SQLite WAL, bandeja del sistema y clasificador local.

@@ -1,0 +1,12 @@
+{
+  "version": "3.3.0",
+  "published_at": "2026-12-17T21:30:27Z",
+  "notes": "Interfaz responsive con separador ajustable, ajuste automático de textos/tablas y actualizador automático Ed25519 + SHA-256 para Windows y Android.",
+  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v3.3.0/RECODEX-BUZON-Windows-x64.exe",
+  "windows_sha256": "671968d9c76da11f0a5c1ac0856f23025711292d771ce21b8e43752e0d796f2d",
+  "windows_size": 6468096,
+  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v3.3.0/RECODEX-BUZON-Android-arm64.apk",
+  "android_sha256": "6eb668709158b12a06c8c8bbc03d09bcce713fe7c1e30d267e0abcd91afce849",
+  "android_size": 1200234,
+  "signature_ed25519": "814cd02b91b8a33ea6dbf0d2734ed1769ab7d9148a827c8444545888b99de7b04973fbdad7fa835ee90719d659beb9dd72ad8c0cbd6b6f6d924e285b31c1bc02"
+}
