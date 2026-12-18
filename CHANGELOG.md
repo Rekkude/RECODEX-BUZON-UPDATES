@@ -1,5 +1,17 @@
 # Changelog — RECODEX-BUZÓN
 
+## [4.2.0] - 2026-12-17
+### Agregado
+- **Calendario Tributario Inteligente (`core/src/calendar.rs`, `TaxCalendar.kt`, `db.rs`, `BuzonDb.kt`):**
+  - Cronograma oficial SUNAT 2026 completo (RS N.° 281-2022/SUNAT y Ley N.° 31940) para los 10 dígitos finales del RUC (`0–9`), **Buenos Contribuyentes / UESP**, **Obligaciones Mensuales** (IGV, Renta, PLAME, Nuevo RUS), **SIRE (RVIE / RCE)** y **Renta Anual 2025** (General y MYPE/PN).
+  - Cálculo 100% local en SQLite sin consultas adicionales a SUNAT y soporte de actualización remota independiente mediante `calendar.json` firmado con Ed25519.
+  - 7 estados de seguimiento (`Próximo vencimiento`, `Vence hoy`, `Fecha vencida sin verificar`, `Marcado como presentado`, `Presentación verificada`, `Pendiente de pago`, `Pago verificado`), sin marcar cumplimiento automático al vencer la fecha.
+  - Integrado en **Seguimiento** (Windows y Android) con contorno dorado para vencimiento inmediato (`0–1` d), naranja para próximos (`2–7` d) y rojo para vencidos sin verificar.
+  - Alertas agrupadas en Android (`SyncWorker.despacharAlertasCalendarioLocal`) a `7`, `3`, `1` y `0` días antes del vencimiento.
+
+### Corregido
+- **Regla de novedades tras desconexión (`BuzonDb.kt`):** eliminada la restricción arbitraria de 30 días en `guardarNotificacionesLote`; cualquier documento detectado por primera vez tras completar la línea base se marca como `es_nuevo = 1` aunque haya ocurrido durante una desconexión prolongada.
+
 ## [4.1.0] - 2026-12-17
 ### Mejorado
 - **Contadores globales exactos y separación histórico/nuevo (`BuzonDb.kt`, `MainActivity.kt`):**
