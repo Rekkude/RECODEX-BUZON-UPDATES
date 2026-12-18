@@ -1,5 +1,11 @@
 # Changelog — RECODEX-BUZÓN
 
+## [3.8.0] - 2026-12-17
+### Mejorado
+- **Arquitectura ultraligera en bandeja para Windows (`windows/src/main.rs`, `windows/src/ui/mod.rs`):** separación lógica dentro del único EXE portable entre el monitor residente en bandeja (`--minimized`, bucle nativo Win32 `GetMessageW` + `SetTimer` + Tokio `worker_threads(1)`, sin inicializar `eframe`/OpenGL/`atio6axx.dll`) y la ventana gráfica bajo demanda. Al minimizar a bandeja, la memoria privada baja de `109.64 MiB` a **`5.32 MiB`** (`-95.1%`), el Working Set de `126.05 MiB` a **`23.33 MiB`** (`-81.5%`), los hilos de `20` a **`9`**, los handles de `412` a **`289`** y la CPU en reposo se mantiene en **`0%`**.
+- **Visor PDF Android (`PdfViewerDialog.kt`):** agregados ajuste a página completa vs. ajuste al ancho (`Página` / `Ancho`) y rotación en incrementos de `90°` (`Rotar`), conservando límites adaptativos de píxeles, `DisposableEffect` para reciclar `Bitmap` y zoom `1x–3x`.
+- **Descarga documental SUNAT (`sunat.rs`):** decodificación RFC 5987 `filename*=` en `Content-Disposition`, detección case-insensitive de `<!doctype` HTML de error y reconocimiento de firmas binarias ZIP (`PK\x03\x04`).
+
 ## [3.7.1] - 2026-12-17
 ### Mejorado
 - **Recuperación de descargas OTA interrumpidas (`updater.rs`, `AppUpdater.kt`):** soporte real de reanudación mediante `HTTP Range: bytes=<offset>-` (`206 Partial Content`) con archivos `.part` y `.part.meta` verificados por versión y SHA-256, conservando el progreso ante cortes de red en Windows y Android.

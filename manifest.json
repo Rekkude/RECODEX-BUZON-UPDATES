@@ -1,12 +1,12 @@
 {
-  "version": "3.7.1",
-  "published_at": "2026-12-18T02:52:32Z",
-  "notes": "V3.7.1: Reanudacion OTA por HTTP Range en Windows y Android, reemplazo portable con reintentos seguros y snooze persistente de actualizaciones.",
-  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v3.7.1/RECODEX-BUZON-Windows-x64.exe",
-  "windows_sha256": "181990bc9d3d47fe81302352207355600845e3d43a367785ee78b2cc2bc81777",
-  "windows_size": 6497280,
-  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v3.7.1/RECODEX-BUZON-Android-arm64.apk",
-  "android_sha256": "aafcc976bf23b1a9c04a298d2df68efe03403ddf38f8fc31d67b07ffa6d03a08",
+  "version": "3.8.0",
+  "published_at": "2026-12-18T03:22:44Z",
+  "notes": "V3.8.0: Arquitectura ultraligera en bandeja sin OpenGL (5.32 MiB privados, 23.33 MiB WS, 0% CPU), visor PDF Android con ajuste ancho/pagina y rotacion 90 grados, y mejoras en descargas SUNAT.",
+  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v3.8.0/RECODEX-BUZON-Windows-x64.exe",
+  "windows_sha256": "184ec0e9170277a28be116e436e526993e8bc9c8cf73da91694d90d50a7422e8",
+  "windows_size": 6501888,
+  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v3.8.0/RECODEX-BUZON-Android-arm64.apk",
+  "android_sha256": "c9f89ba7aecb0e2da96281cdc7c1fa01a16a134bf6fd6507e197aadfcd022eb1",
   "android_size": 1320311,
-  "signature_ed25519": "9994fdb9373f4556500706a6ea954fdb30565496eaec13f22b8022164255ef806a64df59c04ab84a181e6763bd6cc9ea1d0d61ffe78bdb7c97fedf49e720bb09"
+  "signature_ed25519": "cc94a06671e1c19277520b94f06f9f98694e38cc45fbf3d7d66fc5b3c5454482ed36ff56ff866f59bd2ddafb87071a725aa869244a03c243fa7cf425e03aaa08"
 }
