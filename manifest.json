@@ -1,12 +1,12 @@
 {
-  "version": "4.2.1",
-  "published_at": "2026-12-18T05:00:08Z",
-  "notes": "V4.2.1: Calendario mensual exacto de 7 columnas en Windows y Android (hoy dorado, vencimientos en azul), acceso directo en barra inferior, tarjetas limpias con modal de detalle, IGV-Renta/PLAME/SIRE separados y auditoria de contadores historicos.",
-  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.2.1/RECODEX-BUZON-Windows-x64.exe",
-  "windows_sha256": "ee1ec290b8c6439322cffc1624090ee6523389ebc05debb860064b873158a712",
+  "version": "4.3.0",
+  "published_at": "2026-12-18T11:35:33Z",
+  "notes": "V4.3.0: Motor documental universal con encabezados y tablas RHE/FE/SIRE, deteccion completa de adjuntos listAttach y enlaces en JSON/HTML, y visor PDF Android multitactil continuo con zoom focal y nitidez dinamica.",
+  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.3.0/RECODEX-BUZON-Windows-x64.exe",
+  "windows_sha256": "f16138d55d1ea4494b10518e8b89f74dd55995aeb205bfdeae5c19f1e536910e",
   "windows_size": 6548480,
-  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.2.1/RECODEX-BUZON-Android-arm64.apk",
-  "android_sha256": "2aa2fcfb76d90fc21f9c419d7be7a63fb6b85cfe639d8dd89a19178e441d3af4",
-  "android_size": 1369487,
-  "signature_ed25519": "7fa204a3ba5deea4d42975768e7ce1ed3c7129b29a7b41f064e63cca2648e776ff02d18e7e315cc8b6165db21da5c1e5333f90cc7adef062ea1d5dd0a46cf407"
+  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.3.0/RECODEX-BUZON-Android-arm64.apk",
+  "android_sha256": "86be53c1934bab96de20d84a8b5346bb5f09ce08664ede730f40ddd27e3e4941",
+  "android_size": 1385875,
+  "signature_ed25519": "fca37725007f672dad0efcdb5eccb31edddf2a853397277ac11f9031bdd1749a3f153640afcabe246d7ea04efeca435c8c3e0dbebe845aa4176018c1aa0bc606"
 }

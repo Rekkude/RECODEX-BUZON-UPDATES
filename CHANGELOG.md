@@ -1,5 +1,17 @@
 # Changelog — RECODEX-BUZÓN
 
+## [4.3.0] - 2026-12-18
+### Mejorado y Corregido
+- **Motor documental universal (`SunatClient.kt`):**
+  - Eliminada la concatenación sin encabezados en respuestas JSON genéricas; `renderJsonObjeto` + `humanizarClave` preservan las etiquetas oficiales (`Comprobantes emitidos`, `Comprobantes anulados`, `Periodo tributario`, `Importe total`, etc.) y conservan los valores `0` con su significado.
+  - Extracción automática de tablas HTML (`<table>` / `<th>`) tanto en mensajes HTML directos como dentro de campos JSON o arreglos JSON (`RHE`, `FE`, `SIRE`, `RCE`/`RVIE`).
+- **Detección completa de adjuntos (`core/src/sunat.rs`, `SunatClient.kt`):**
+  - Eliminado el filtro restrictivo `indMensaje == 1 || 2` en `listAttach` tanto en Rust como en Android para no omitir constancias, anexos ni archivos informativos con otros indicadores.
+  - Extracción de enlaces HTML dentro de cadenas JSON escapadas (`\"` / `%22`).
+- **Visor PDF multitáctil continuo en Android (`PdfViewerDialog.kt`):**
+  - Desplazamiento vertical continuo entre páginas (`LazyColumn`), pinch-to-zoom continuo con dos dedos centrado en el punto focal (`centroid`), doble toque en el punto seleccionado (`1x ↔ 2.4x`), arrastre horizontal fluido, ocultar/mostrar barras al tocar y re-renderizado en alta resolución (`renderTier = 1/2/3`) al ampliar.
+  - Renderizado exclusivo de páginas visibles bajo `Mutex`, reciclaje inmediato de `Bitmap` al salir del viewport (`DisposableEffect`) y cierre seguro de `PdfRenderer`.
+
 ## [4.2.1] - 2026-12-17
 ### Corregido y Mejorado
 - **Calendario mensual exacto de 7 columnas (`MainActivity.kt`, `windows/src/ui/mod.rs`):**
