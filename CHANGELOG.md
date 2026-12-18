@@ -1,5 +1,15 @@
 # Changelog — RECODEX-BUZÓN
 
+## [4.8.1] - 2026-12-18
+### Estabilización, Rendimiento OpenGL/CPU, UX Codex y Paridad OTA
+- **Inicialización OpenGL y CPU en reposo (`windows/src/main.rs`, `windows/src/ui/mod.rs`, `windows/src/worker.rs`):**
+  - Limpieza inmediata del framebuffer OpenGL a `#10141D` al construir la ventana, marco oscuro Win32 (`DWMWA_USE_IMMERSIVE_DARK_MODE`) y traslado de `reconciliar_calendario_todas_empresas()` fuera del constructor UI.
+  - Reducción de CPU en reposo de `2.81%` a **`0.000%–0.078%`** (UI abierta) y **`0.000%`** en modo bandeja `--minimized` (`23.8 MiB` WS) mediante caché de telemetría, coalescencia de recargas SQLite y suspensión de temporizadores inactivos.
+  - Icono oficial RECODEX en ventana y bandeja (`tray.rs`), reemplazo de los `38` `small_button` por componentes estilizados (`btn_primary` / `btn_secondary` / `btn_danger`), glifo pintado de estado en barra lateral y ajuste responsive (`540×420` mínimo) para `1024×768` y `1366×768`.
+- **Paridad OTA Windows y Android (`4.8.1` / `versionCode = 481`):**
+  - Corregido `AppUpdater.CURRENT_VERSION` (`4.7.0` -> `4.8.1`) e implementados los 3 modos OTA configurables en Android (`OtaMode`: `Solo notificar`, `Descargar y preguntar`, `Automático`) con persistencia Wi-Fi en `SyncWorker` y `MainActivity`, además de ejecución en segundo plano de `DescargarYSolicitar` / `Automatico` con verificación de conexión medida en Windows (`es_conexion_medida_windows`).
+  - Añadida tarjeta de sincronización progresiva en Android durante `syncing` para evitar mostrar estado vacío mientras la consulta está activa.
+
 ## [4.7.0] - 2026-12-18
 ### Renovación Integral — Windows UI & Non-Blocking Engine
 - **Eliminación total de congelamientos (`windows/src/ui/mod.rs`, `worker.rs`, `main.rs`):**

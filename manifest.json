@@ -1,12 +1,12 @@
 {
-  "version": "4.7.0",
-  "published_at": "2026-12-18T15:26:41Z",
-  "notes": "V4.7.0 (Windows UI & Non-Blocking Engine): Cero block_on en hilo grafico, apertura documental inmediata con estado discreto cancelable, correlacion por req_id, instancia unica Win32, barra lateral compacta (Buzon/Calendario/Seguimiento/Empresas/Ajustes), atajos de teclado (Ctrl+F/Flechas/Enter/Esc), menu contextual, visor PDF nativo ligero bajo demanda (Windows.Data.Pdf), Guardar como y estados por adjunto.",
-  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.7.0/RECODEX-BUZON-Windows-x64.exe",
-  "windows_sha256": "a6397db1c79157388bd3d5b639960b67f38340005f88812d7da1cd020acb730a",
-  "windows_size": 6673408,
-  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.7.0/RECODEX-BUZON-Android-arm64.apk",
-  "android_sha256": "b7d909ea7207aa5a5fc4835b979a4edd626744fd6906da047e8b4c1c7939c9bc",
-  "android_size": 1402259,
-  "signature_ed25519": "f8a6a3e1fbe7657bb9a65d6f3b2c7b562edfa4cb54136a9426fbb71b0e62c550e6e40a71667d648605ad832d33e662cc63dfe6dd3ed023823174113cb8866c01"
+    "version":  "4.8.1",
+    "published_at":  "2026-12-18T20:50:42Z",
+    "notes":  "V4.8.1: Inicializacion OpenGL en caliente (149-213 ms) y limpieza inmediata #10141D sin destello blanco; reduccion de CPU en reposo (2.81% -\u003e 0.000%-0.078% UI, 0.000% / 23.8 MiB bandeja); controles nativos unificados al diseno Codex y responsive 1024x768+; paridad OTA de 3 modos con restriccion Wi-Fi/red medida en Windows y Android (versionCode 481).",
+    "windows_url":  "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.8.1/RECODEX-BUZON-Windows-x64.exe",
+    "windows_sha256":  "afbd4fd5a3b296c5314222ca67ce83d758f481c7a0a00e458d48a4fc73de44a9",
+    "windows_size":  6727680,
+    "android_url":  "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.8.1/RECODEX-BUZON-Android-arm64.apk",
+    "android_sha256":  "f701a46431f6c4a8392e34853ed5cc669bc9cb7359e2c5bdcd4b680c7a7e285f",
+    "android_size":  1402359,
+    "signature_ed25519":  "6ce7209d814e746eff6791bf28efb7c95e3c937a725489a4152db32db836981578e1fc427b2eaf8b93186841b6d0b4e26e18f7b473ef6d3b75f8bc33a45e810d"
 }
