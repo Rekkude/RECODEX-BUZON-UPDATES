@@ -1,5 +1,17 @@
 # Changelog — RECODEX-BUZÓN
 
+## [4.6.0] - 2026-12-18
+### Agregado y Corregido — RECODEX LIVE STATUS
+- **Estado en vivo reactivo (`StateFlow` en Android, `set_notifier` + `request_repaint` en Rust/Windows):**
+  - Eliminado `remember(...)` estático en `MainActivity.kt`; cabecera y panel **Estado en vivo · SUNAT** reaccionan inmediatamente vía `SunatStatusMonitor.metrics` y `liveProgress` sin realizar solicitudes extra a SUNAT.
+  - Muestra servicio consultado, página, tiempo transcurrido, estado parcial, salud de sesión SOL (`Sesión SOL válida`, `Sesión expirada (renovando)`, `Credenciales inválidas`), antigüedad de medición (`hace Xs/Xm`, marcando >30 min como `Medición antigua`), separación de `Respuesta` vs `Sync completa` y cuenta regresiva real (`en Xs`).
+- **Prevención de bloqueo permanente `HALF_OPEN`:**
+  - `HalfOpenGuard` en Rust y `releaseHalfOpenProbe` en `finally` en Android + lease de seguridad de `45 s`.
+- **Reintento individual de buzón, UX limpia y entidades HTML:**
+  - Acción individual en el panel para reintentar solo `Buzón de notificaciones` o `Buzón de mensajes` respetando `Retry-After`.
+  - Eliminado el spinner de carga superpuesto sobre los mensajes (`PullToRefreshBox(indicator = {})`).
+  - Migración `BuzonDb` v8 para limpiar entidades HTML (`&oacute;`, `&deg;`, etc.) en asuntos históricos almacenados.
+
 ## [4.5.0] - 2026-12-18
 ### Corregido y Mejorado — Connectivity Engine V2
 - **Desacoplamiento de buzones y prioridad tributaria (`SyncCoordinator.kt`, `SunatClient.kt`, `core/src/sunat.rs`):**
