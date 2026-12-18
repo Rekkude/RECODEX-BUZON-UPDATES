@@ -1,12 +1,12 @@
 {
-  "version": "4.8.2",
-  "published_at": "2026-12-18T21:55:00Z",
-  "notes": "V4.8.2: Detección y descarga completa de documento principal (rvalores_/id_archivo) y constancia de notificación en Windows y Android; extractor de texto PDF con ASCII85Decode + FlateDecode + ToUnicode CMap y búsqueda integrada en el visor PDF; clasificación tributaria diferenciada (RC Requerimiento de Pago, Requerimiento de pago, Cobranza coactiva, Fiscalización); separación visual de roles documentales, sección técnica JSON desplegable y exportación Excel CSV (versionCode 482).",
-  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.8.2/RECODEX-BUZON-Windows-x64.exe",
-  "windows_sha256": "51b43307546356a6c70784ed71558063ecb961d351f39f85407d9ca2e1717d46",
+  "version": "4.8.3",
+  "published_at": "2026-12-18T22:12:00Z",
+  "notes": "V4.8.3: Fuente única BuildConfig.VERSION_NAME en Android AppUpdater (PR #4), limpieza automática de avisos y caché OTA obsoleta, recuperación automática de SyncWorker tras actualizar, y paridad de versionado en Windows y Android (versionCode 483).",
+  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.8.3/RECODEX-BUZON-Windows-x64.exe",
+  "windows_sha256": "755418282688fbe30a4349fca11023e5c40cf19b1342e25c64904729bab36ed0",
   "windows_size": 6767104,
-  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.8.2/RECODEX-BUZON-Android-arm64.apk",
-  "android_sha256": "f921e66aefaa5d0a09c964f427c24687b08b41c62286e3566efb6e3aa65549f5",
-  "android_size": 1418739,
-  "signature_ed25519": "57a71eb84c3c8b0595a2c75beeca69b613dde3f4a747c7a20c7ff5b2120beec58c833cfff2f50feeabf1d150c0be89d9f487b24267e48e89b8ba2fcf8ec09007"
+  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.8.3/RECODEX-BUZON-Android-arm64.apk",
+  "android_sha256": "939677f1495677660cfc7f2132ad2db35b37d2240a35753e5cacf0b6d84e2430",
+  "android_size": 1418743,
+  "signature_ed25519": "7b2695802c054c6385de898e2a67b4531ec41893b2f2c8f968728ccfd2022bb6859441397f1f16d661ed6f52bc9c38006fa712e8ef6a7a60fb8af0ecdf82cc0e"
 }
