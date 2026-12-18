@@ -1,12 +1,12 @@
 {
-  "version": "4.8.3",
-  "published_at": "2026-12-18T22:12:00Z",
-  "notes": "V4.8.3: Fuente única BuildConfig.VERSION_NAME en Android AppUpdater (PR #4), limpieza automática de avisos y caché OTA obsoleta, recuperación automática de SyncWorker tras actualizar, y paridad de versionado en Windows y Android (versionCode 483).",
-  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.8.3/RECODEX-BUZON-Windows-x64.exe",
-  "windows_sha256": "755418282688fbe30a4349fca11023e5c40cf19b1342e25c64904729bab36ed0",
-  "windows_size": 6767104,
-  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.8.3/RECODEX-BUZON-Android-arm64.apk",
-  "android_sha256": "939677f1495677660cfc7f2132ad2db35b37d2240a35753e5cacf0b6d84e2430",
-  "android_size": 1418743,
-  "signature_ed25519": "7b2695802c054c6385de898e2a67b4531ec41893b2f2c8f968728ccfd2022bb6859441397f1f16d661ed6f52bc9c38006fa712e8ef6a7a60fb8af0ecdf82cc0e"
+  "version": "4.9.0",
+  "published_at": "2026-12-18T22:40:00Z",
+  "notes": "V4.9.0 Smart Deadline & Universal Documents: integración PR #5, detección conservadora de vencimientos/comparecencias/presentaciones con hora y modificaciones de plazo, eventos_documentales e integración idempotente al calendario multiempresa con alertas locales 7/3/1/0 días, visor TXT nativo con búsqueda/copia/descarga (UTF-8/UTF-16/Windows-1252) y soporte TXT en application/octet-stream (versionCode 490).",
+  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.9.0/RECODEX-BUZON-Windows-x64.exe",
+  "windows_sha256": "3bcd0015b8562b96098b536c1a6516bdfef3c9c81c1c0eae7b61b76efeb23f80",
+  "windows_size": 6787584,
+  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.9.0/RECODEX-BUZON-Android-arm64.apk",
+  "android_sha256": "afe2ebdf3b51db66914b3efcf4b53cc88d3098878ca107c9be2c2975519c5f2e",
+  "android_size": 1435123,
+  "signature_ed25519": "401afda831a5fcf5d7d25cfb769542bc465e1806c29a0facd20155deb90504813e454188a0b4f79ac06e76a4a5a866d604ff4ba08faca343ebc775802a053201"
 }
