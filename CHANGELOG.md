@@ -1,5 +1,15 @@
 # Changelog — RECODEX-BUZÓN
 
+## [4.2.1] - 2026-12-17
+### Corregido y Mejorado
+- **Calendario mensual exacto de 7 columnas (`MainActivity.kt`, `windows/src/ui/mod.rs`):**
+  - Cuadrícula mensual interactiva (`L M M J V S D`) con navegación entre meses y años, abriendo directamente en el mes actual.
+  - Día actual destacado en **dorado** (`#D4A73A`) y fechas con próximos vencimientos destacadas en **azul** (`#3B82F6`).
+  - Selector de empresa en encabezado y pestañas **Próximas** (orden ascendente desde hoy), **Hoy**, **Seleccionado**, **Pendientes**, **Historial** (más reciente primero) y **Recordatorios**.
+  - Tarjetas simplificadas sin botones repetidos (`Presentado`, `Pend. pago`, `Pagado` movidos al detalle modal al pulsar la tarjeta), separando **Declaración IGV–Renta**, **PLAME** y **SIRE — RCE y RVIE** como obligaciones independientes (`calendar.rs`, `TaxCalendar.kt`).
+  - Configuración de régimen tributario y Buen Contribuyente trasladada a la pestaña **Empresas**.
+- **Auditoría de contadores (`BuzonDb.kt` v6):** limpieza única en migración de filas históricas (>30 días) que quedaron marcadas como `es_nuevo = 1` en versiones anteriores, preservando alertas pendientes (`confirmado_local = 0`) y documentos recientes.
+
 ## [4.2.0] - 2026-12-17
 ### Agregado
 - **Calendario Tributario Inteligente (`core/src/calendar.rs`, `TaxCalendar.kt`, `db.rs`, `BuzonDb.kt`):**

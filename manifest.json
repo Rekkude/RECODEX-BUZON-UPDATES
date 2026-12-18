@@ -1,12 +1,12 @@
 {
-  "version": "4.2.0",
-  "published_at": "2026-12-18T04:46:42Z",
-  "notes": "V4.2.0: Calendario Tributario Inteligente SUNAT 2026 (10 digitos RUC, Buenos Contribuyentes, SIRE, Nuevo RUS, Renta Anual), 7 estados con contornos dorado/naranja/rojo, alertas 7d/3d/1d/hoy y correccion de novedades tras desconexion.",
-  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.2.0/RECODEX-BUZON-Windows-x64.exe",
-  "windows_sha256": "42d0e03be331f00b60ca84dda1df96308cd5ea5caff5551c0f34ca9f1f9fc182",
-  "windows_size": 6526976,
-  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.2.0/RECODEX-BUZON-Android-arm64.apk",
-  "android_sha256": "8d49dee794452b02c8fd350e8b57a04afc8e4d06f90cf8f28079dbbfe1eb409b",
+  "version": "4.2.1",
+  "published_at": "2026-12-18T05:00:08Z",
+  "notes": "V4.2.1: Calendario mensual exacto de 7 columnas en Windows y Android (hoy dorado, vencimientos en azul), acceso directo en barra inferior, tarjetas limpias con modal de detalle, IGV-Renta/PLAME/SIRE separados y auditoria de contadores historicos.",
+  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.2.1/RECODEX-BUZON-Windows-x64.exe",
+  "windows_sha256": "ee1ec290b8c6439322cffc1624090ee6523389ebc05debb860064b873158a712",
+  "windows_size": 6548480,
+  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.2.1/RECODEX-BUZON-Android-arm64.apk",
+  "android_sha256": "2aa2fcfb76d90fc21f9c419d7be7a63fb6b85cfe639d8dd89a19178e441d3af4",
   "android_size": 1369487,
-  "signature_ed25519": "9764ae24f74cf76201a9bd97a0d06b4ff4daa97173570739da20b3119fa22ac6f069ee990d034f2693fe13082e19146c978f93b153cd7e807e0a7ced4b6c4d02"
+  "signature_ed25519": "7fa204a3ba5deea4d42975768e7ce1ed3c7129b29a7b41f064e63cca2648e776ff02d18e7e315cc8b6165db21da5c1e5333f90cc7adef062ea1d5dd0a46cf407"
 }
