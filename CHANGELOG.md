@@ -1,5 +1,17 @@
 # Changelog — RECODEX-BUZÓN
 
+## [4.7.0] - 2026-12-18
+### Renovación Integral — Windows UI & Non-Blocking Engine
+- **Eliminación total de congelamientos (`windows/src/ui/mod.rs`, `worker.rs`, `main.rs`):**
+  - Eliminadas todas las llamadas `self.rt.block_on(...)` del hilo gráfico; detalle documental, descargas individuales/por lote y renderizado PDF se ejecutan vía canales Tokio cancelables por `req_id`.
+  - Apertura inmediata del panel derecho con información local y estado discreto en segundo plano; respuestas tardías ya no sobrescriben documentos seleccionados posteriormente.
+  - Protección de instancia única Win32 (`Local\RECODEX_BUZON_UI_SINGLE` / `TRAY_SINGLE`) evitando procesos duplicados al restaurar desde la bandeja.
+- **Interfaz Windows renovada:**
+  - Barra lateral compacta con logotipo RECODEX y acceso directo a **Buzón**, **Calendario**, **Seguimiento**, **Empresas**, **Ajustes** e indicador en vivo.
+  - Tarjetas completamente clicables, menú contextual funcional, contorno dorado exclusivo del documento más reciente global (`ultima_notificacion_id`), atajos de teclado (`Ctrl+F`, `↑/↓`, `Enter`, `Esc`, `Ctrl+1..5`) y eliminación de clonación por frame de `visor_doc`.
+- **Visor PDF nativo ligero bajo demanda (`windows/src/pdf_viewer.rs`):**
+  - Renderizado mediante `Windows.Data.Pdf.PdfDocument` sin dependencias pesadas, zoom continuo (`Ctrl + rueda`), ajuste al ancho, desplazamiento, **Guardar como**, **Abrir carpeta** y liberación de textura al cerrar.
+
 ## [4.6.0] - 2026-12-18
 ### Agregado y Corregido — RECODEX LIVE STATUS
 - **Estado en vivo reactivo (`StateFlow` en Android, `set_notifier` + `request_repaint` en Rust/Windows):**

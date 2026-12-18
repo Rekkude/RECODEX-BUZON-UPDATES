@@ -1,12 +1,12 @@
 {
-  "version": "4.6.0",
-  "published_at": "2026-12-18T15:01:19Z",
-  "notes": "V4.6.0 (RECODEX LIVE STATUS): Panel y cabecera reactivos en vivo via StateFlow (Android) y eventos/repaint (Windows) sin trafico extra a SUNAT, liberacion segura de HALF_OPEN (HalfOpenGuard / releaseHalfOpenProbe), estado parcial y salud de sesion SOL, antiguedad de medicion, cuenta regresiva real, reintento individual por buzon, sin spinners superpuestos y limpieza de entidades HTML en BD.",
-  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.6.0/RECODEX-BUZON-Windows-x64.exe",
-  "windows_sha256": "599c20964aca67565099ddabf1a8ab2eb20e668d64165271a6830d3e72a64d5c",
-  "windows_size": 6571008,
-  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.6.0/RECODEX-BUZON-Android-arm64.apk",
-  "android_sha256": "e90bec2a5420a1ef04c38bd3e21f4db7a5be9efdc67903d9ebcfd17cd8fcf2ea",
+  "version": "4.7.0",
+  "published_at": "2026-12-18T15:26:41Z",
+  "notes": "V4.7.0 (Windows UI & Non-Blocking Engine): Cero block_on en hilo grafico, apertura documental inmediata con estado discreto cancelable, correlacion por req_id, instancia unica Win32, barra lateral compacta (Buzon/Calendario/Seguimiento/Empresas/Ajustes), atajos de teclado (Ctrl+F/Flechas/Enter/Esc), menu contextual, visor PDF nativo ligero bajo demanda (Windows.Data.Pdf), Guardar como y estados por adjunto.",
+  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.7.0/RECODEX-BUZON-Windows-x64.exe",
+  "windows_sha256": "a6397db1c79157388bd3d5b639960b67f38340005f88812d7da1cd020acb730a",
+  "windows_size": 6673408,
+  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.7.0/RECODEX-BUZON-Android-arm64.apk",
+  "android_sha256": "b7d909ea7207aa5a5fc4835b979a4edd626744fd6906da047e8b4c1c7939c9bc",
   "android_size": 1402259,
-  "signature_ed25519": "4239d5d2f2ef47c13a568b2b3461c3853b845c35e5edde290ba24732a0140a712fed8fcca87903eb60879817426c9437a650da9034787be22331ca6ba2a5610d"
+  "signature_ed25519": "f8a6a3e1fbe7657bb9a65d6f3b2c7b562edfa4cb54136a9426fbb71b0e62c550e6e40a71667d648605ad832d33e662cc63dfe6dd3ed023823174113cb8866c01"
 }
