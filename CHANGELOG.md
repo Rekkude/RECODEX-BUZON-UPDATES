@@ -1,5 +1,18 @@
 # Changelog — RECODEX-BUZÓN
 
+## [4.0.0] - 2026-12-17
+### Mejorado
+- **Rediseño visual RECODEX-BUZÓN en Android (`MainActivity.kt`):**
+  - Logo vectorial propio de sobre con indicador de verificación (`RecodexEnvelopeLogo`), encabezado **RECODEX** y subtítulo **BUZÓN**, iconos superiores de alertas (con badge activo) y sincronización (`RecodexSyncIcon`).
+  - Indicador en tiempo real de monitoreo activo (`Monitoreo activo` / `Sincronizando` / `Reconectando`) y última sincronización.
+  - Tres tarjetas KPI reales (`Empresas`, `Nuevos`, `Urgentes`), buscador integrado con menú de filtros (`Filtros`), sección `Recientes` con selector de año (`Año: Todos`), agrupación cronológica (`Hoy`, `Este mes`, `Anteriores`) y tarjetas documentales compactas con contador de archivos.
+- **Optimización extrema de tráfico de datos (`SunatClient.kt`, `SyncWorker.kt`):**
+  - Persistencia cifrada de sesión (`SunatCookieJar` protegido con `CryptoKeystore` AES-GCM en Android Keystore + Base64) entre ejecuciones de `WorkManager` para evitar re-autenticaciones OAuth2 redundantes.
+  - Compresión `gzip` (`GZIPInputStream` explícito con medición de bytes en cable) en consultas JSON `listNotiMenPag`.
+  - Bloqueo single-flight por empresa (`tryAcquireCompanySync`) en `SyncWorker` y primer plano.
+  - Telemetría de tráfico sanitizada visible en `Ajustes → Estado del monitoreo` (`KiB` y cantidad de solicitudes).
+- **Windows (`V4.0.0`):** conserva el monitor residente en bandeja en **`18.18 MiB`** Working Set y **`4.52 MiB`** de memoria privada (`0%` CPU en reposo).
+
 ## [3.9.0] - 2026-12-17
 ### Mejorado
 - **Descargas PDF y documentos SUNAT en Android (`SunatClient.kt`, `MainActivity.kt`):**

@@ -1,12 +1,12 @@
 {
-  "version": "3.9.0",
-  "published_at": "2026-12-18T03:41:43Z",
-  "notes": "V3.9.0: Descargas PDF Android corregidas con pool de sesiones y Content-Disposition, visor PDF nativo con pinch/doble toque/compartir, pull-to-refresh, retroceso predictivo y monitor Windows en 18.14 MiB WS / 5.19 MiB privados.",
-  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v3.9.0/RECODEX-BUZON-Windows-x64.exe",
-  "windows_sha256": "389597a8edef9568ad31d04965eae06972df3ea6790613a8dd87b1dd83dc27e3",
+  "version": "4.0.0",
+  "published_at": "2026-12-18T04:02:44Z",
+  "notes": "V4.0.0: Rediseño visual RECODEX-BUZON en Android (logo sobre, KPIs Empresas/Nuevos/Urgentes, buscador con filtros, agrupacion cronologica), sesion persistente cifrada en WorkManager, compresion gzip y telemetria real de trafico.",
+  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.0.0/RECODEX-BUZON-Windows-x64.exe",
+  "windows_sha256": "f9901e20db1c0ffe2d8cc9c239cd5a5d268d1500fa01911134dca4e45480e9a9",
   "windows_size": 6501888,
-  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v3.9.0/RECODEX-BUZON-Android-arm64.apk",
-  "android_sha256": "677571fedcb2698d2151129680ae0ce51a825fc103576dccbea1a3eced2ecd56",
-  "android_size": 1336723,
-  "signature_ed25519": "c3dcd61a292fc8dcf733d52aaca005f633218da5b06c6e12b0fbfc4a9c695b5a6aea5f3e3f986d5b4e4c1cc33694d05e21ee862f4e3eabe38a54a7329a4c7407"
+  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.0.0/RECODEX-BUZON-Android-arm64.apk",
+  "android_sha256": "bdbf655bcc7c0fc53991ef004c2ede0368bb40547c7e287fddaf112f7ad0a741",
+  "android_size": 1353107,
+  "signature_ed25519": "73d16b8294736520d89c23c9b1b83867d9684997814226b9a7a79bd32355ac87e9b4de98debdd0cadec3382a1986c521626d368f22a50044bef53c876bbc2b02"
 }
