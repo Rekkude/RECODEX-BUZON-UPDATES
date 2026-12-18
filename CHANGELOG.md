@@ -1,5 +1,11 @@
 # Changelog — RECODEX-BUZÓN
 
+## [3.7.1] - 2026-12-17
+### Mejorado
+- **Recuperación de descargas OTA interrumpidas (`updater.rs`, `AppUpdater.kt`):** soporte real de reanudación mediante `HTTP Range: bytes=<offset>-` (`206 Partial Content`) con archivos `.part` y `.part.meta` verificados por versión y SHA-256, conservando el progreso ante cortes de red en Windows y Android.
+- **Reemplazo portable y reinicio automático en Windows (`updater.rs`):** reintentos seguros (`10` ciclos) al sustituir `RECODEX-BUZON.exe`, respaldo `.bak` con rollback automático ante fallo y relanzamiento limpio.
+- **Posposición persistente en Android (`MainActivity.kt`, `SyncWorker.kt`):** el botón «Después» guarda `update_snooze_version` para evitar avisos repetidos en segundo plano para la misma versión.
+
 ## [3.7.0] - 2026-12-17
 ### Agregado
 - **Clasificación documental SUNAT en 17 familias (`classifier.rs`, `DocumentClassifier.kt`):** clasificación conservadora compartida entre Windows y Android (`Cobranza coactiva`, `Embargos y medidas cautelares`, `Órdenes de pago`, `Resoluciones de multa`, `Fiscalización / verificación`, `Requerimientos`, `Esquelas y citaciones`, `Cartas inductivas e inconsistencias`, `Fraccionamiento / aplazamiento`, `Devoluciones / compensaciones`, `Declaraciones y pagos`, `Comprobantes de pago electrónicos`, `Libros y registros electrónicos`, `Expediente / trámite`, `Inscripción y ficha RUC`, `Beneficios y exoneraciones`, `Comunicación general`), con elevación de prioridad al inspeccionar adjuntos, extracción estricta de números de expediente (`EXPEDIENTE`) y revisión manual explícita ante documentos sin clasificar.
