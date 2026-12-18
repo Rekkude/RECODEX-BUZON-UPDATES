@@ -1,5 +1,18 @@
 # Changelog — RECODEX-BUZÓN
 
+## [4.1.0] - 2026-12-17
+### Mejorado
+- **Contadores globales exactos y separación histórico/nuevo (`BuzonDb.kt`, `MainActivity.kt`):**
+  - Migración SQLite (`v4`) con `contarResumenGlobal()` sobre toda la base local (evitando contar únicamente los primeros 50 ítems) y filtros directos desde los tres KPIs (`Empresas`, `Nuevos`, `Urgentes`).
+  - Los documentos con fecha anterior a 30 días no se marcan automáticamente como `es_nuevo = 1` durante reconciliaciones posteriores a la línea base.
+- **Cronología precisa y contorno dorado exclusivo (`MainActivity.kt`, `windows/src/ui/mod.rs`):**
+  - Agrupación cronológica en Android por **Hoy**, **Ayer**, **Esta semana** y **Fechas anteriores**.
+  - Destacado con contorno dorado discreto (`#D4AF37`) exclusivamente en el último documento recibido (sin animaciones).
+- **Centro de notificaciones, acciones rápidas y resumen diario (`BuzonDb.kt`, `MainActivity.kt`, `SyncWorker.kt`, `windows/src/ui/mod.rs`):**
+  - Centro de alertas persistente desde el icono superior (`listarCentroAlertas`) con acciones **Abrir**, **Posponer 1h** y **Confirmar**.
+  - Favoritos (`★`), etiquetas personalizadas y notas internas persistidas en SQLite (`toggleFavorito`, `guardarNotaYEtiqueta`); pulsación larga (`combinedClickable`) en Android y menú contextual (`context_menu`) en Windows.
+  - Resumen diario local configurable por hora en `Ajustes`, generado exclusivamente desde SQLite (`0` consultas a SUNAT).
+
 ## [4.0.0] - 2026-12-17
 ### Mejorado
 - **Rediseño visual RECODEX-BUZÓN en Android (`MainActivity.kt`):**
