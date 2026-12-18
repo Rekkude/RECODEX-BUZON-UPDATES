@@ -1,12 +1,12 @@
 {
-    "version":  "4.8.1",
-    "published_at":  "2026-12-18T20:50:42Z",
-    "notes":  "V4.8.1: Inicializacion OpenGL en caliente (149-213 ms) y limpieza inmediata #10141D sin destello blanco; reduccion de CPU en reposo (2.81% -\u003e 0.000%-0.078% UI, 0.000% / 23.8 MiB bandeja); controles nativos unificados al diseno Codex y responsive 1024x768+; paridad OTA de 3 modos con restriccion Wi-Fi/red medida en Windows y Android (versionCode 481).",
-    "windows_url":  "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.8.1/RECODEX-BUZON-Windows-x64.exe",
-    "windows_sha256":  "afbd4fd5a3b296c5314222ca67ce83d758f481c7a0a00e458d48a4fc73de44a9",
-    "windows_size":  6727680,
-    "android_url":  "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.8.1/RECODEX-BUZON-Android-arm64.apk",
-    "android_sha256":  "f701a46431f6c4a8392e34853ed5cc669bc9cb7359e2c5bdcd4b680c7a7e285f",
-    "android_size":  1402359,
-    "signature_ed25519":  "6ce7209d814e746eff6791bf28efb7c95e3c937a725489a4152db32db836981578e1fc427b2eaf8b93186841b6d0b4e26e18f7b473ef6d3b75f8bc33a45e810d"
+  "version": "4.8.2",
+  "published_at": "2026-12-18T21:55:00Z",
+  "notes": "V4.8.2: Detección y descarga completa de documento principal (rvalores_/id_archivo) y constancia de notificación en Windows y Android; extractor de texto PDF con ASCII85Decode + FlateDecode + ToUnicode CMap y búsqueda integrada en el visor PDF; clasificación tributaria diferenciada (RC Requerimiento de Pago, Requerimiento de pago, Cobranza coactiva, Fiscalización); separación visual de roles documentales, sección técnica JSON desplegable y exportación Excel CSV (versionCode 482).",
+  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.8.2/RECODEX-BUZON-Windows-x64.exe",
+  "windows_sha256": "51b43307546356a6c70784ed71558063ecb961d351f39f85407d9ca2e1717d46",
+  "windows_size": 6767104,
+  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.8.2/RECODEX-BUZON-Android-arm64.apk",
+  "android_sha256": "f921e66aefaa5d0a09c964f427c24687b08b41c62286e3566efb6e3aa65549f5",
+  "android_size": 1418739,
+  "signature_ed25519": "57a71eb84c3c8b0595a2c75beeca69b613dde3f4a747c7a20c7ff5b2120beec58c833cfff2f50feeabf1d150c0be89d9f487b24267e48e89b8ba2fcf8ec09007"
 }
