@@ -1,5 +1,19 @@
 # Changelog — RECODEX-BUZÓN
 
+## [3.9.0] - 2026-12-17
+### Mejorado
+- **Descargas PDF y documentos SUNAT en Android (`SunatClient.kt`, `MainActivity.kt`):**
+  - Reutilización de sesión (`sessionPool` por `empresaId`) con renovación automática ante `SESION_EXPIRADA`.
+  - Decodificación HTML previa al sanitizar nombres de enlaces (corrigiendo nombres como `aqu_iacute_.pdf` y priorizando nombres descriptivos o `Content-Disposition` RFC 5987 `filename*=`/`filename=`).
+  - Detección por firma binaria para PDF (`%PDF-`), ZIP (`PK\x03\x04`) y XML (`<?xml`), diferenciando enlaces web HTML de consulta (`ENLACE_WEB_HTML`), errores HTTP (`404`/`410`) y ausencia de aplicación externa.
+  - Tarjetas compactas de archivos adjuntos en lugar de botones sobredimensionados.
+- **Visor PDF nativo en Android (`PdfViewerDialog.kt`):**
+  - Pinch-to-zoom con dos dedos (`1x–4x`), doble toque (`1x ↔ 2.2x`), desplazamiento libre, toque simple para ocultar/mostrar controles, re-renderizado en alta resolución al hacer zoom (`> 1.35x`), ajuste ancho/página, rotación `90°`, compartir (`ACTION_SEND`) y apertura externa (`ACTION_VIEW`).
+- **Gestos, Pull-to-Refresh y Single-Flight (`AndroidManifest.xml`, `MainActivity.kt`, `SunatClient.kt`):**
+  - Habilitado retroceso predictivo (`android:enableOnBackInvokedCallback="true"`) y `BackHandler` para regresar desde detalle o pestañas secundarias al Buzón.
+  - `PullToRefreshBox` en el listado del Buzón sin limpiar documentos locales y bloqueo single-flight (`tryAcquireCompanySync`) por empresa.
+- **Monitor Windows (`V3.9.0`):** conserva la arquitectura Win32 en bandeja con `18.14 MiB` Working Set y `5.19 MiB` de memoria privada (`0%` CPU en reposo).
+
 ## [3.8.0] - 2026-12-17
 ### Mejorado
 - **Arquitectura ultraligera en bandeja para Windows (`windows/src/main.rs`, `windows/src/ui/mod.rs`):** separación lógica dentro del único EXE portable entre el monitor residente en bandeja (`--minimized`, bucle nativo Win32 `GetMessageW` + `SetTimer` + Tokio `worker_threads(1)`, sin inicializar `eframe`/OpenGL/`atio6axx.dll`) y la ventana gráfica bajo demanda. Al minimizar a bandeja, la memoria privada baja de `109.64 MiB` a **`5.32 MiB`** (`-95.1%`), el Working Set de `126.05 MiB` a **`23.33 MiB`** (`-81.5%`), los hilos de `20` a **`9`**, los handles de `412` a **`289`** y la CPU en reposo se mantiene en **`0%`**.
