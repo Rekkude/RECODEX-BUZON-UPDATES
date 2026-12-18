@@ -1,12 +1,12 @@
 {
-  "version": "4.4.0",
-  "published_at": "2026-12-18T14:28:43Z",
-  "notes": "V4.4.0: Motor de reconexion inteligente (ConnectivityManager + NetworkCallback en Android, recuperacion tras suspension en Windows, circuit breaker por servicio con Retry-After), monitor SUNAT Status clicable sin trafico extra y decodificacion de entidades HTML en asuntos.",
-  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.4.0/RECODEX-BUZON-Windows-x64.exe",
-  "windows_sha256": "c6132c158529d05ac42611e9d6edd5492d8275aa9ba35124f6b3322c88a7b380",
-  "windows_size": 6560256,
-  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.4.0/RECODEX-BUZON-Android-arm64.apk",
-  "android_sha256": "6b4c7c5d8ecc54c6ae54c948478f82c7a1a883e05660596f6b058ec787665d0d",
-  "android_size": 1385875,
-  "signature_ed25519": "14db61343f8ff978ec51a227232317b979bae835b3b2b1319f8d490881bca0081c2521adc0c206129905b0cacbfb2d9f55b2edc7c91ff35393873a042691570c"
+  "version": "4.5.0",
+  "published_at": "2026-12-18T14:48:15Z",
+  "notes": "V4.5.0 (Connectivity Engine V2): Desacoplamiento de buzones (Notificaciones primero), coordinador unico SyncCoordinator, checkpoints transaccionales por pagina, cola persistente de alertas, errores tipados con preservacion de sesion, circuit breaker CLOSED/OPEN/HALF_OPEN con Retry-After exacto, NetworkMonitor reactivo a cambios de transporte/validacion y telemetria 30d.",
+  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.5.0/RECODEX-BUZON-Windows-x64.exe",
+  "windows_sha256": "b54d9a4295563c47cf07a68c8fe0679e601083f3889e293b1e101e99f7a4b578",
+  "windows_size": 6565888,
+  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.5.0/RECODEX-BUZON-Android-arm64.apk",
+  "android_sha256": "794c9ef287ffd2ac9786d72c3bf433c812f8fed5558a17a4265e097c67687019",
+  "android_size": 1402259,
+  "signature_ed25519": "a95f100d27553fded078009f6f96f3c7939b03365162e3119d9320bb8969bdb960c8546593c96069d132873b4059a8648bd7121580a8ead97fee974d3ba8b104"
 }

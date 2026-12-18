@@ -1,5 +1,18 @@
 # Changelog — RECODEX-BUZÓN
 
+## [4.5.0] - 2026-12-18
+### Corregido y Mejorado — Connectivity Engine V2
+- **Desacoplamiento de buzones y prioridad tributaria (`SyncCoordinator.kt`, `SunatClient.kt`, `core/src/sunat.rs`):**
+  - `Buzón de notificaciones` (`tipoMsj=2`) se consulta primero y de forma independiente de `Buzón de mensajes` (`tipoMsj=1`); la falla o latencia alta (ej. 21.8 s) de un buzón ya no bloquea al otro.
+- **Coordinador único, checkpoints por página y cola persistente de alertas (`BuzonDb.kt` v7, `SyncCoordinator.kt`, `SyncWorker.kt`, `MainActivity.kt`):**
+  - Sincronización manual, periódica y por recuperación de red unificadas en `SyncCoordinator` con lock por empresa.
+  - Guardado transaccional página a página en `notificaciones`, estado de reanudación en `sync_checkpoints` (con reconciliación de página 1) y cola `cola_notificaciones` para que documentos detectados en sincronizaciones parciales o manuales no pierdan su alerta.
+- **Preservación de sesiones y errores tipados (`SunatException`, `SunatError`):**
+  - Sesiones válidas se conservan ante `Timeout`, `DNS`, `TLS`, `HTTP 500/503`, `429` y cambios de red; solo se renuevan ante `SESION_EXPIRADA` o `CREDENCIALES`.
+  - Timeouts separados: conexión `10 s`, lectura `25 s` (`30 s` en Mensajes) y límite total `90 s` por buzón.
+- **Circuit Breaker real (`CLOSED` / `OPEN` / `HALF_OPEN`), `NetworkMonitor` y telemetría 30d (`status.rs`, `NetworkMonitor.kt`, `BuzonDb.kt`):**
+  - Sonda única `HALF_OPEN`, respeto exacto de `Retry-After`, `NetworkMonitor` reactivo a `NET_CAPABILITY_VALIDATED` y cambios `Wi-Fi ↔ Datos móviles ↔ VPN`, ocultamiento de reintentos vencidos, `--%` sin muestras y persistencia compactada de 30 días (`telemetry_30d`) con desglose `TTFB / Descarga / Parse / SQLite`.
+
 ## [4.4.0] - 2026-12-18
 ### Agregado
 - **Motor de reconexión inteligente (`NetworkMonitor.kt`, `SyncWorker.kt`, `core/src/status.rs`, `windows/src/worker.rs`):**
