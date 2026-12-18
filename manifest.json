@@ -1,12 +1,12 @@
 {
-  "version": "4.9.0",
-  "published_at": "2026-12-18T22:40:00Z",
-  "notes": "V4.9.0 Smart Deadline & Universal Documents: integración PR #5, detección conservadora de vencimientos/comparecencias/presentaciones con hora y modificaciones de plazo, eventos_documentales e integración idempotente al calendario multiempresa con alertas locales 7/3/1/0 días, visor TXT nativo con búsqueda/copia/descarga (UTF-8/UTF-16/Windows-1252) y soporte TXT en application/octet-stream (versionCode 490).",
-  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.9.0/RECODEX-BUZON-Windows-x64.exe",
-  "windows_sha256": "3bcd0015b8562b96098b536c1a6516bdfef3c9c81c1c0eae7b61b76efeb23f80",
-  "windows_size": 6787584,
-  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.9.0/RECODEX-BUZON-Android-arm64.apk",
-  "android_sha256": "afe2ebdf3b51db66914b3efcf4b53cc88d3098878ca107c9be2c2975519c5f2e",
+  "version": "4.9.1",
+  "published_at": "2026-12-18T22:55:00Z",
+  "notes": "V4.9.1 Hotfix Documental (PR #6): migración SQLite v8→v9 conservando empresas/historial/recordatorios/credenciales, apertura correcta de adjuntos TXT entregados por SUNAT con MIME application/pdf, independencia entre visor documental e indexación de vencimientos, y eliminación de errores SQL crudos (versionCode 491).",
+  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.9.1/RECODEX-BUZON-Windows-x64.exe",
+  "windows_sha256": "7121d7a80333bd386c03ae6a56bc2bfc09d2c2a6e742de019172e63481f45ef2",
+  "windows_size": 6789120,
+  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.9.1/RECODEX-BUZON-Android-arm64.apk",
+  "android_sha256": "83219153719885f8aa0020b79b72123bf4ebe2ee1537a2511b99ed0024d78519",
   "android_size": 1435123,
-  "signature_ed25519": "401afda831a5fcf5d7d25cfb769542bc465e1806c29a0facd20155deb90504813e454188a0b4f79ac06e76a4a5a866d604ff4ba08faca343ebc775802a053201"
+  "signature_ed25519": "0c583a5d8e09bc16da0976fddb8482f95e9e20920f80bb891cacb7b47b62a2fea6d0d73ce3df7235663e0b73b00b120bf56cc7ec316b3617361dc1565e738508"
 }
