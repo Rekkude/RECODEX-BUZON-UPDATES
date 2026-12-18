@@ -1,12 +1,12 @@
 {
-  "version": "4.3.0",
-  "published_at": "2026-12-18T11:35:33Z",
-  "notes": "V4.3.0: Motor documental universal con encabezados y tablas RHE/FE/SIRE, deteccion completa de adjuntos listAttach y enlaces en JSON/HTML, y visor PDF Android multitactil continuo con zoom focal y nitidez dinamica.",
-  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.3.0/RECODEX-BUZON-Windows-x64.exe",
-  "windows_sha256": "f16138d55d1ea4494b10518e8b89f74dd55995aeb205bfdeae5c19f1e536910e",
-  "windows_size": 6548480,
-  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.3.0/RECODEX-BUZON-Android-arm64.apk",
-  "android_sha256": "86be53c1934bab96de20d84a8b5346bb5f09ce08664ede730f40ddd27e3e4941",
+  "version": "4.4.0",
+  "published_at": "2026-12-18T14:28:43Z",
+  "notes": "V4.4.0: Motor de reconexion inteligente (ConnectivityManager + NetworkCallback en Android, recuperacion tras suspension en Windows, circuit breaker por servicio con Retry-After), monitor SUNAT Status clicable sin trafico extra y decodificacion de entidades HTML en asuntos.",
+  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.4.0/RECODEX-BUZON-Windows-x64.exe",
+  "windows_sha256": "c6132c158529d05ac42611e9d6edd5492d8275aa9ba35124f6b3322c88a7b380",
+  "windows_size": 6560256,
+  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v4.4.0/RECODEX-BUZON-Android-arm64.apk",
+  "android_sha256": "6b4c7c5d8ecc54c6ae54c948478f82c7a1a883e05660596f6b058ec787665d0d",
   "android_size": 1385875,
-  "signature_ed25519": "fca37725007f672dad0efcdb5eccb31edddf2a853397277ac11f9031bdd1749a3f153640afcabe246d7ea04efeca435c8c3e0dbebe845aa4176018c1aa0bc606"
+  "signature_ed25519": "14db61343f8ff978ec51a227232317b979bae835b3b2b1319f8d490881bca0081c2521adc0c206129905b0cacbfb2d9f55b2edc7c91ff35393873a042691570c"
 }

@@ -1,5 +1,17 @@
 # Changelog — RECODEX-BUZÓN
 
+## [4.4.0] - 2026-12-18
+### Agregado
+- **Motor de reconexión inteligente (`NetworkMonitor.kt`, `SyncWorker.kt`, `core/src/status.rs`, `windows/src/worker.rs`):**
+  - Detección nativa de cambios de red en Android (`ConnectivityManager.NetworkCallback` + `NET_CAPABILITY_VALIDATED` + transporte `Wi-Fi` / `Datos móviles` / `VPN` / `Ethernet`) con disparo controlado en `WorkManager` al recuperar conexión.
+  - Detección de reanudación tras suspensión en Windows (`Instant::now()` delta > 120 s) para sincronización inmediata.
+  - Circuit breaker por servicio SUNAT, backoff exponencial con jitter, respeto de `Retry-After` y separación estricta entre fallos locales (`SinInternetLocal`), credenciales inválidas y saturación/indisponibilidad de SUNAT (`429` / `5xx`).
+- **Monitor SUNAT Status sin tráfico adicional (`MainActivity.kt`, `windows/src/ui/mod.rs`):**
+  - Indicador de conexión clicable en Windows (**● SUNAT**) y Android (`Monitoreo activo · Red`) que muestra estado por servicio, latencia, tasa de éxito, último HTTP, próximo reintento y barras de historial reciente usando únicamente telemetría de sincronizaciones normales.
+
+### Corregido
+- **Entidades HTML visibles en asuntos (`SunatClient.kt`):** decodificación de `&oacute;`, `&deg;`, `&ntilde;` y entidades numéricas/porcentuales al ingerir `desAsunto` en Android.
+
 ## [4.3.0] - 2026-12-18
 ### Mejorado y Corregido
 - **Motor documental universal (`SunatClient.kt`):**
