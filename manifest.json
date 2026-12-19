@@ -1,12 +1,12 @@
 {
-  "version": "5.1.1",
-  "published_at": "2026-12-19T15:52:35Z",
-  "notes": "RECODEX-BUZÓN V5.1.1 (Windows x64 + Android ARM64, versionCode 511): PULSO UI Refinement (encabezados propios por pantalla, FlowRow Radar, etiquetas humanizadas sin duplicar RUC, badge explícito PDF/TXT), Tax Calendar Engine Norma XII con propagación de cobertura normativa >2027 y jurisdicciones La Libertad/Trujillo, Pulse Alerts con horario silencioso y celebraciones opcionales, reconciliación canónica SIRE SQLite, busy_timeout explícito y exportación Resumen Excel paginada en segundo plano (0 % CPU en reposo Windows, 48/48 Rust + 42/42 Kotlin).",
-  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v5.1.1/RECODEX-BUZON-Windows-x64.exe",
-  "windows_sha256": "e687bb318d84c016432ef7b405ca22b8ee14339f8a2ad4663d0902348c16c21e",
+  "version": "5.1.2",
+  "published_at": "2026-12-19T16:14:12Z",
+  "notes": "RECODEX-BUZÓN V5.1.2 (Windows x64 + Android ARM64, versionCode 512): sistema de notificaciones optimizado con los 8 canales Pulse Alerts preservando decisiones previas del usuario (nuevo canal recodex_festividades en baja prioridad), IMPORTANCE_HIGH/heads-up y vibraciones diferenciadas para Críticas y Urgentes/Vencimientos, agrupación de informativas por empresa manteniendo individuales las críticas, acciones directas Ver documento / Revisar luego / Recordar 1h (sin alterar SUNAT), y panel Notificaciones y prioridades en Ajustes con acceso directo a Android (48/48 Rust + 42/42 Kotlin + Honor 50 físico OK).",
+  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v5.1.2/RECODEX-BUZON-Windows-x64.exe",
+  "windows_sha256": "06dfb655f36f68de2cd47c693211e287561bf960451fd7c93d5332a15f964343",
   "windows_size": 6857216,
-  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v5.1.1/RECODEX-BUZON-Android-arm64.apk",
-  "android_sha256": "624cb415e15c068c95a784cdc7359a56f7978bba84fed9b1371b371a9c678f0c",
-  "android_size": 1501799,
-  "signature_ed25519": "c9177cca3642c13fcca737b65f002fe65d495c8402b4b3141168836e27acd2787128fb87beb7f8b91c9f2250498aaadaa6dd52376ee0341fdc82f32b87b7030e"
+  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v5.1.2/RECODEX-BUZON-Android-arm64.apk",
+  "android_sha256": "e196cd3400d9a5dd70bcaea91ebf86484d9f03198d1b74102b7df72f4a239e08",
+  "android_size": 1518187,
+  "signature_ed25519": "8d7b67e89c7785b048c24398c5e517d8fa0bb10f4ca0b719227ffaa29dd536e434a436135b38af418d57d3e9f473328204b575ed2196b0a115d8ab71a3be3a0c"
 }
