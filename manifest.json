@@ -1,12 +1,12 @@
 {
-  "version": "5.1.2",
-  "published_at": "2026-12-19T16:14:12Z",
-  "notes": "RECODEX-BUZÓN V5.1.2 (Windows x64 + Android ARM64, versionCode 512): sistema de notificaciones optimizado con los 8 canales Pulse Alerts preservando decisiones previas del usuario (nuevo canal recodex_festividades en baja prioridad), IMPORTANCE_HIGH/heads-up y vibraciones diferenciadas para Críticas y Urgentes/Vencimientos, agrupación de informativas por empresa manteniendo individuales las críticas, acciones directas Ver documento / Revisar luego / Recordar 1h (sin alterar SUNAT), y panel Notificaciones y prioridades en Ajustes con acceso directo a Android (48/48 Rust + 42/42 Kotlin + Honor 50 físico OK).",
-  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v5.1.2/RECODEX-BUZON-Windows-x64.exe",
-  "windows_sha256": "06dfb655f36f68de2cd47c693211e287561bf960451fd7c93d5332a15f964343",
+  "version": "5.1.3",
+  "published_at": "2026-12-19T16:25:26Z",
+  "notes": "RECODEX-BUZÓN V5.1.3 Hotfix (Windows x64 + Android ARM64, versionCode 513): corrige la regresión de ab221bd donde el botón Revisar luego ejecutaba ACTION_CONFIRM. Ahora ACTION_REVIEW_LATER únicamente descarta el aviso sin alterar confirmado_local/es_nuevo/fecha_revision_local, Recordar 1h crea recordatorio sin confirmar, y Ver documento abre el ID exacto mediante open_noti_id. Incluye NotificationActionContractTest (43/43 Kotlin + 48/48 Rust + Honor 50 físico OK).",
+  "windows_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v5.1.3/RECODEX-BUZON-Windows-x64.exe",
+  "windows_sha256": "4477b73ab3b92afc1bb04a59f9dca66cdf919f85a59e85bbf0f8ffeeeacd35bb",
   "windows_size": 6857216,
-  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v5.1.2/RECODEX-BUZON-Android-arm64.apk",
-  "android_sha256": "e196cd3400d9a5dd70bcaea91ebf86484d9f03198d1b74102b7df72f4a239e08",
+  "android_url": "https://github.com/Rekkude/RECODEX-BUZON-UPDATES/releases/download/v5.1.3/RECODEX-BUZON-Android-arm64.apk",
+  "android_sha256": "0f065fd5532589ee4c919bbedcc37062f95cc62caa915d00245b99a1a579b607",
   "android_size": 1518187,
-  "signature_ed25519": "8d7b67e89c7785b048c24398c5e517d8fa0bb10f4ca0b719227ffaa29dd536e434a436135b38af418d57d3e9f473328204b575ed2196b0a115d8ab71a3be3a0c"
+  "signature_ed25519": "27754b27cebc630ecf5f7f5328ae61251e242547347309a3de766b07d848522c4a69f45aba13e1bbadb3cd0128e2c8366f9f03dce6a840e893605a52eb1c7202"
 }
